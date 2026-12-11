@@ -1,4 +1,4 @@
-# Swiss Signs WE-Module for Cities: Skylines II  
+# Swiss Signs WE-Module
 
 Hallo, Ciao, Bonjour and Hello!  
 This is a **Write Everywhere module** that brings a collection of **Swiss road and traffic signs** into your game.  
